@@ -1,0 +1,49 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Local datasets
+data/raw/
+data/processed/
+
+# Generated evaluation reports
+results/threshold_comparison_custom.csv
+
+# Build and log output
+build/
+dist/
+*.egg-info/
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+**/.env
+**/.env.*
+**/secrets.toml
+!.env.example
+
+# Private keys and secret-bearing certificates
+*.pem
+*.key
+*.p12
+*.pfx
+**/id_rsa
+**/id_ed25519
+
+# Local model backups
+models/churn_model_32features_backup.joblib
+
+# Operating system files
+.DS_Store
+Thumbs.db
